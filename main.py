@@ -1,4 +1,9 @@
 import pygame
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 pygame.init()
 window = pygame.display.set_mode((1200, 400))
 track = pygame.image.load('track6.png')
